@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="my_button" parent="Widget.AppCompat.Button">
+        <item name="android:layout_margin">14dp</item>
+    </style>
+
+    <style name="my_button.big_text" >
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="main_cart">
+        <item name="android:background">@color/black</item>
+    </style>
+
+</resources>

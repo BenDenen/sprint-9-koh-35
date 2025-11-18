@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Sprint9Koh35" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">@color/custom</item>
+        <item name="colorAccent">@color/custom2</item>
+        <item name="colorAlert">@color/black2</item>
+    </style>
+
+    <style name="Theme.Sprint9Koh35" parent="Base.Theme.Sprint9Koh35" />
+</resources>
